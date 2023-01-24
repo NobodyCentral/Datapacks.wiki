@@ -23,6 +23,3 @@ Allows you to throw your item on top of an anvil with the correct material(s) to
  - Tridents
  - Fishing rods
  - Flint and steel-s
-
-## Further comments
-And yes, I do plan on doing armour, just in a different datapack.
