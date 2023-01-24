@@ -9,7 +9,7 @@ Allows you to throw your armour on top of an anvil with the correct material(s) 
 
 ### Materials
  - Only cow leather
- - Iron ingot
+ - Iron ingot (To clear some potential confusion, both iron and chainmain armour use iron ingots, because they have the same durability)
  - Gold ingot
  - Diamond
  - Netherite scrap (All netherite tools take 4 to fully repair, no matter the tool type)
