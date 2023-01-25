@@ -16,4 +16,4 @@ Allows you to throw your item on top of a smithing table with the correct materi
  - Netherite ingot
 
 ## Further comments
-And yes, I do plan on doing armour, just in a different datapack.
+There is a specific upgrade path currently. This is soon to be removed.
